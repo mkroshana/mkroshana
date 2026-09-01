@@ -1,23 +1,24 @@
 # Roshana Perera
 
-Full-stack engineer, infrastructure builder, and UI/UX lead based in Colombo, Sri Lanka.
+Full-stack engineer, infrastructure specialist, and UI/UX lead based in Colombo, Sri Lanka.
 
 ---
 
-## Experience & Roles
+## Experience & Organizations
 
-- **JobProMax & The Job Helpers** | Infrastructure and UI/UX Lead
-- **MettaByte** | Web and Technology Lead
-- **Virtusa** (Dec 2021 - Aug 2025) | Software Engineer (Enterprise microservices, British Telecom / BT Openreach Oxygen, CSG Singleview)
-- **The Job Helpers** (Nov 2020 - Dec 2021) | Web Developer
+- **MettaByte** | Infrastructure and Technology Lead
+  - Spearheading infrastructure architecture, deployment pipelines, and full-stack engineering across company ventures and products (JobProMax, The Job Helpers, SailR / Evidando, ArcReach, and ArcDeck).
+- **Virtusa** (Dec 2021 - Aug 2025) | Software Engineer
+  - Enterprise microservices development, British Telecom / BT Openreach Oxygen platform, and CSG Singleview telecom billing systems.
 
 ---
 
 ## Focus Areas
 
-- **Full-Stack & Product Engineering** | Building performant, accessible web platforms with Next.js, TypeScript, Tailwind CSS, and Java/Node.js backend architectures.
-- **Virtualization & Homelab Infrastructure** | Operating self-hosted hypervisors on Proxmox VE, Unraid, Docker, LXC, ZFS storage arrays, and mesh overlays (Tailscale, NetBird).
-- **Tooling & Platform Systems** | Developing outbound email delivery pipelines (ArcReach), homelab monitoring tools (ArcDeck), and custom design systems.
+- **Cloud & Infrastructure Engineering** | Designing and operating reliable infrastructure across Azure, Cloudflare, Docker container stacks, and automated GitHub Actions CI/CD workflows.
+- **Full-Stack & Product Engineering** | Building performant, accessible web applications with Next.js, TypeScript, Tailwind CSS, and Java/Node.js backend architectures.
+- **Virtualization & Homelab Systems** | Operating self-hosted hypervisors on Proxmox VE, Unraid, LXC, ZFS storage arrays, and mesh overlays (Tailscale, NetBird).
+- **Platform Tooling & Architecture** | Developing outbound delivery pipelines, infrastructure monitoring interfaces, and production design systems.
 
 ---
 
@@ -25,10 +26,11 @@ Full-stack engineer, infrastructure builder, and UI/UX lead based in Colombo, Sr
 
 | Domain | Technologies |
 |---|---|
-| **Frontend & UI/UX** | Next.js, React, TypeScript, Tailwind CSS, Design Systems |
+| **Cloud & Infrastructure** | Azure, Cloudflare Tunnels/Workers, Docker, GitHub Actions, Linux/Bash |
+| **Virtualization & Storage** | Proxmox VE, Unraid, LXC, ZFS Storage Pools |
+| **Networking & Tooling** | Tailscale, NetBird, Git, Sentry, Monitoring Tools |
 | **Backend & Architecture** | Java (JVM), Node.js, Python (FastAPI), REST Microservices, SQL |
-| **Virtualization & Storage** | Proxmox VE, Unraid, Docker, LXC, ZFS Storage Pools |
-| **Cloud & Networking** | Azure, Cloudflare Tunnels/Workers, Tailscale, NetBird, GitHub Actions |
+| **Frontend & UI/UX** | Next.js, React, TypeScript, Tailwind CSS, Design Systems |
 
 ---
 
